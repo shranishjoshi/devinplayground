@@ -1,0 +1,3 @@
+crm.db
+*.db
+__pycache__/
